@@ -1,4 +1,6 @@
 # Student-Studio (学生成绩管理系统)
+https://mark876-ai.github.io/Student-Studio/
+
 
 STUDENT STUDIO 的官方网站及发布中心——一款用于学生成绩管理、数据可视化和学业表现分析的现代桌面应用程序。
 
